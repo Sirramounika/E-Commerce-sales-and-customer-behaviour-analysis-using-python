@@ -12,6 +12,9 @@ The analysis was performed using Python and its data analysis libraries.
 - **Source:** UCI Machine Learning Repository
 - **Period:** December 2010 – December 2011
 - **Dataset Type:** Real-world retail transaction data
+- **Dataset Link:** https://archive.ics.uci.edu/dataset/352/online+retail
+
+- **Note:** Download the dataset and place the CSV file in the same folder as the Jupyter Notebook before running the analysis.
 
 ## Tools and Libraries
 
